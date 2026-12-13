@@ -93,5 +93,3 @@ New shortages are rare, so this will take a long time to say anything firm, and 
 - Medicaid prices cover retail pharmacies, so most hospital injectables have no price.
 
 **Next:** inspection data, then risk that follows a single factory across all the drugs it makes.
-
-*Built with Claude Code as a coding assistant. I set the goals and constraints, reviewed the evidence, and made the project decisions.*
